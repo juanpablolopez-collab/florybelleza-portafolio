@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flor &amp; Belleza | Portafolio comercial</title>
+<meta name="description" content="Flor & Belleza: el sistema de caja, pedidos e inventario hecho para una floristería con maquillaje y regalos. Caja, ramos al gusto, pedidos web, WhatsApp, inventario por tallos y reportes.">
+<meta property="og:title" content="Flor & Belleza · Sistema para floristerías">
+<meta property="og:description" content="Caja, ramos al gusto, pedidos web, WhatsApp, inventario por tallos y reportes en un solo lugar.">
+<meta property="og:image" content="img/pantallas/pc-caja.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-caja" viewBox="0 0 24 24"><path d="M4 9h16v10a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/><path d="M7 9V5.5A1.5 1.5 0 0 1 8.5 4h7A1.5 1.5 0 0 1 17 5.5V9M9 14h6"/></symbol>
+    <symbol id="i-flor" viewBox="0 0 24 24"><circle cx="12" cy="9" r="2.2"/><path d="M12 6.8c0-2.5 1-4.3 2.6-4.3S17 4.6 14.8 7.4M14.2 9.6c2.4.6 4 2 3.6 3.5s-2.6 1.8-4.6-.6M11 11c-.8 2.4-2.3 3.8-3.8 3.3S5.8 12 8.6 10.6M9.8 8.4C7.4 7.6 6 6 6.6 4.6s2.7-1.4 4.2 1.6"/><path d="M12 11.2V21.5M12 17c-1.8-2.2-4-2.5-5.5-2M12 18.5c1.6-1.6 3.4-1.8 4.8-1.3"/></symbol>
+    <symbol id="i-pedidos" viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="9.5" y="4" width="5" height="11" rx="1.5"/><rect x="16" y="4" width="5" height="7" rx="1.5"/></symbol>
+    <symbol id="i-celular" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6" height="6" rx="1"/><rect x="14.5" y="3.5" width="6" height="6" rx="1"/><rect x="3.5" y="14.5" width="6" height="6" rx="1"/><path d="M14.5 14.5h2.5v2.5M20.5 14.5v6h-6M17 20.5v-1"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1-4.4A8.5 8.5 0 1 1 20.5 12z"/><path d="M8.5 11h7M8.5 14.5h4.5"/></symbol>
+    <symbol id="i-impresora" viewBox="0 0 24 24"><path d="M7 8.5V3.5h10v5"/><rect x="3.5" y="8.5" width="17" height="8" rx="2"/><path d="M7 14h10v6.5H7z"/></symbol>
+    <symbol id="i-reporte" viewBox="0 0 24 24"><path d="M4 20.5h16"/><rect x="5.5" y="11" width="3" height="7" rx="1"/><rect x="10.5" y="6" width="3" height="12" rx="1"/><rect x="15.5" y="13.5" width="3" height="4.5" rx="1"/></symbol>
+    <symbol id="i-caja2" viewBox="0 0 24 24"><path d="M3.5 8 12 3.5 20.5 8v8L12 20.5 3.5 16z"/><path d="M3.5 8 12 12.5 20.5 8M12 12.5v8"/></symbol>
+    <symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M5 8h14l-1 12.5H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+    <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h5l3-6h-4l-2-4H8M14 7h3"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8.2-7.5 9.5-4.3-1.3-7.5-5-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-equipo" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19.5c.5-3 2.7-5 5.5-5s5 2 5.5 5"/><circle cx="17" cy="9" r="2.3"/><path d="M15.5 14.3c2.4-.4 4.5 1.3 5 4.2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-ojo" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+    <symbol id="i-pantalla" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></symbol>
+  </defs>
+</svg>
+
+<header class="barra" id="barra">
+  <a class="barra__marca" href="#portada" aria-label="Inicio">
+    <span class="barra__logo">🌸</span>
+    <span>Flor <i>&amp;</i> Belleza</span>
+  </a>
+  <nav class="barra__nav" aria-label="Secciones">
+    <a href="#producto">Producto</a>
+    <a href="#problemas">Soluciones</a>
+    <a href="#funciones">Funciones</a>
+    <a href="#flujo">Un día</a>
+    <a href="#pantallas">Pantallas</a>
+    <a href="#valor">Por qué</a>
+  </nav>
+  <a class="boton boton--chico" data-wa href="#">Agendar demostración</a>
+</header>
+
+<main>
+
+<!-- A. PORTADA -->
+<section class="portada" id="portada">
+  <div class="portada__fondo" aria-hidden="true">
+    <img src="img/flores/rosas-rosadas.webp" alt="" class="portada__foto portada__foto--a">
+    <img src="img/flores/hortensias.webp" alt="" class="portada__foto portada__foto--b">
+    <img src="img/flores/tulipanes.webp" alt="" class="portada__foto portada__foto--c">
+  </div>
+  <div class="contenedor portada__grid">
+    <div class="portada__texto">
+      <p class="etiqueta revelar">Software de caja y pedidos para floristerías</p>
+      <h1 class="revelar">Flor <span class="degradado">&amp;</span> Belleza</h1>
+      <p class="portada__frase revelar">Toda la floristería en una sola pantalla: <strong>ventas, ramos, encargos, inventario de flores y caja</strong>, desde el mostrador hasta la puerta del cliente.</p>
+      <div class="portada__acciones revelar">
+        <a class="boton" href="#funciones">Conocer el sistema <svg><use href="#i-flecha"/></svg></a>
+        <a class="boton boton--fantasma" href="#pantallas"><svg><use href="#i-ojo"/></svg> Ver pantallas reales</a>
+      </div>
+      <ul class="portada__datos revelar">
+        <li><b>3</b><span>formas de vender: caja, tienda web y WhatsApp</span></li>
+        <li><b>5</b><span>medios de pago, también mixtos</span></li>
+        <li><b>1</b><span>solo sistema, en PC y celular</span></li>
+      </ul>
+    </div>
+    <div class="portada__visual revelar">
+      <figure class="marco marco--pc">
+        <div class="marco__barra"><i></i><i></i><i></i><span>Flor &amp; Belleza · Caja</span></div>
+        <img src="img/pantallas/pc-caja.webp" alt="Pantalla real de la caja de Flor & Belleza con una venta en curso" width="1600" height="960">
+      </figure>
+      <figure class="marco marco--cel portada__cel">
+        <img src="img/pantallas/cel-caja.webp" alt="Caja de la vendedora en el celular" width="700" height="1515">
+      </figure>
+    </div>
+  </div>
+  <a class="portada__bajar" href="#producto" aria-label="Bajar"><span></span></a>
+</section>
+
+<!-- B. PRODUCTO -->
+<section class="seccion" id="producto">
+  <div class="contenedor">
+    <div class="encabezado revelar">
+      <p class="etiqueta">El producto</p>
+      <h2>Un sistema hecho para la forma en que trabaja una floristería</h2>
+      <p>Flor &amp; Belleza es un programa que se instala en el computador del local y que las vendedoras también usan desde su celular. Ahí se cobra en mostrador, se arman ramos al gusto, se reciben los pedidos de la tienda web y de WhatsApp, se lleva el inventario de flores por tallos y se cuadra la caja al final del día.</p>
+    </div>
+    <div class="canales">
+      <article class="canal revelar">
+        <svg class="icono"><use href="#i-pantalla"/></svg>
+        <h3>Caja del local</h3>
+        <p>Vende flores sueltas, ramos, maquillaje y regalos con fotos grandes y un toque.</p>
+      </article>
+      <article class="canal revelar">
+        <svg class="icono"><use href="#i-celular"/></svg>
+        <h3>Celular de la vendedora</h3>
+        <p>Cada vendedora entra con su QR y su PIN y vende desde su propio teléfono.</p>
+      </article>
+      <article class="canal revelar">
+        <svg class="icono"><use href="#i-bolsa"/></svg>
+        <h3>Tienda web</h3>
+        <p>El cliente arma su ramo, elige fecha y hora, recoge o pide domicilio y sube su comprobante.</p>
+      </article>
+      <article class="canal revelar">
+        <svg class="icono"><use href="#i-chat"/></svg>
+        <h3>WhatsApp</h3>
+        <p>Los chats del negocio dentro de la caja, con botón para convertirlos en pedido.</p>
+      </article>
+    </div>
+    <div class="galeria-flores revelar" aria-hidden="true">
+      <img src="img/flores/rosas-rojas.webp" alt=""><img src="img/flores/girasoles.webp" alt=""><img src="img/flores/arreglo-mesa.webp" alt=""><img src="img/flores/orquidea.webp" alt=""><img src="img/flores/hortensias.webp" alt="">
+    </div>
+    <p class="nota-centro revelar">Pensado para un negocio que vende <b>flores, ramos, maquillaje y detalles</b> en el mismo mostrador.</p>
+  </div>
+</section>
+
+<!-- C. PROBLEMAS -->
+<section class="seccion seccion--oscura" id="problemas">
+  <div class="contenedor">
+    <div class="encabezado revelar">
+      <p class="etiqueta">El problema que soluciona</p>
+      <h2>Lo que pasa todos los días en una floristería con movimiento</h2>
+      <p>Cada solución corresponde a algo que el sistema ya hace hoy.</p>
+    </div>
+    <div class="problemas">
+      <article class="problema revelar">
+        <div class="problema__antes"><span class="chip chip--rojo">Hoy</span><h3>Encargos en el cuaderno</h3><p>Ramos para mañana anotados en papelitos, con la hora y la dirección en otro lado.</p></div>
+        <div class="problema__despues"><span class="chip chip--verde">Con Flor &amp; Belleza</span><p>Cada encargo tiene número y pasa por columnas: <b>Por confirmar pago → Nuevo → Armando → Listo → Entregado</b>, ordenado por hora de entrega y con aviso de los que están por vencer.</p></div>
+      </article>
+      <article class="problema revelar">
+        <div class="problema__antes"><span class="chip chip--rojo">Hoy</span><h3>“¿Cuánto vale un ramo con…?”</h3><p>Sumar a mano tallos, flores distintas y el armado cada vez que alguien pregunta.</p></div>
+        <div class="problema__despues"><span class="chip chip--verde">Con Flor &amp; Belleza</span><p><b>Ramo al gusto:</b> se eligen las flores y cuántas de cada una, y el precio se calcula solo, con el armado y la presentación incluidos.</p></div>
+      </article>
+      <article class="problema revelar">
+        <div class="problema__antes"><span class="chip chip--rojo">Hoy</span><h3>No se sabe cuántas flores hay</h3><p>Rosas que se acaban a mitad de pedido o que se compran de más y se pierden.</p></div>
+        <div class="problema__despues"><span class="chip chip--verde">Con Flor &amp; Belleza</span><p>Inventario por <b>tallos y paquetes</b>, aviso de mínimo, lista de <b>qué pedir</b> y registro de pérdidas. Si falta una flor, el sistema vende igual y avisa <b>“comprar para este pedido”</b>.</p></div>
+      </article>
+      <article class="problema revelar">
+        <div class="problema__antes"><span class="chip chip--rojo">Hoy</span><h3>La caja no cuadra</h3><p>Efectivo, Nequi y transferencias mezclados; al final del día no se sabe qué pasó.</p></div>
+        <div class="problema__despues"><span class="chip chip--verde">Con Flor &amp; Belleza</span><p>Apertura y <b>cierre de caja</b> con lo esperado contra lo contado. Pagos en efectivo, Nequi, Daviplata, transferencia o tarjeta, y <b>pago mixto</b>.</p></div>
+      </article>
+      <article class="problema revelar">
+        <div class="problema__antes"><span class="chip chip--rojo">Hoy</span><h3>WhatsApp en un celular aparte</h3><p>Pedidos que llegan por chat y nadie pasa al cuaderno; comprobantes perdidos.</p></div>
+        <div class="problema__despues"><span class="chip chip--verde">Con Flor &amp; Belleza</span><p>Los chats del local se ven en la caja, se responde desde ahí y con <b>+ Pedido</b> el chat queda convertido en encargo. Los comprobantes de la tienda web quedan guardados.</p></div>
+      </article>
+      <article class="problema revelar">
+        <div class="problema__antes"><span class="chip chip--rojo">Hoy</span><h3>No se sabe quién vendió qué</h3><p>Comisiones calculadas a ojo y retiros de la dueña que descuadran todo.</p></div>
+        <div class="problema__despues"><span class="chip chip--verde">Con Flor &amp; Belleza</span><p>Cada vendedora entra con <b>su PIN</b>. La dueña ve cuánto vendió cada una, registra pagos, gastos y sus propios retiros.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- D. FUNCIONES -->
+<section class="seccion" id="funciones">
+  <div class="contenedor">
+    <div class="encabezado revelar">
+      <p class="etiqueta">Funciones</p>
+      <h2>Todo lo que hace, con pantallas reales</h2>
+      <p>Toque cualquier imagen para verla en grande. Las capturas usan datos de demostración.</p>
+    </div>
+
+    <div class="funcion revelar">
+      <div class="funcion__texto">
+        <span class="funcion__num">01</span>
+        <h3><svg class="icono"><use href="#i-caja"/></svg> Caja rápida con fotos</h3>
+        <p>Buscador, categorías y “más vendidos”. Las flores sueltas tienen botones <b>+3 · +6 · +12</b> tallos. Cada producto se corrige con <b>− / +</b> o se quita con la papelera, y la venta queda siempre visible a la derecha.</p>
+        <ul class="lista-check"><li>Atajos de teclado: F2 buscar, F4 cobrar, F8 encargo</li><li>Venta libre para cosas sin código</li><li>Descuentos y venta a nombre del cliente</li></ul>
+      </div>
+      <button class="funcion__img" data-zoom="img/pantallas/pc-caja.webp" aria-label="Ampliar"><img loading="lazy" src="img/pantallas/pc-caja.webp" alt="Caja con una venta de ramos y maquillaje" width="1600" height="960"></button>
+    </div>
+
+    <div class="funcion funcion--inv revelar">
+      <div class="funcion__texto">
+        <span class="funcion__num">02</span>
+        <h3><svg class="icono"><use href="#i-flor"/></svg> Ramo al gusto</h3>
+        <p>La vendedora (o el cliente desde la tienda web) elige las flores y cuántas de cada una. El precio se calcula solo con el <b>armado y la presentación</b> incluidos. Después se elige estilo, ocasión y la nota de la tarjeta.</p>
+        <ul class="lista-check"><li>Si falta una flor, se vende igual y queda “🛒 comprar para este pedido”</li><li>El inventario nunca queda en negativo</li></ul>
+      </div>
+      <button class="funcion__img" data-zoom="img/pantallas/pc-armar-ramo.webp" aria-label="Ampliar"><img loading="lazy" src="img/pantallas/pc-armar-ramo.webp" alt="Armando un ramo al gusto con 21 flores" width="1600" height="960"></button>
+    </div>
+
+    <div class="funcion revelar">
+      <div class="funcion__texto">
+        <span class="funcion__num">03</span>
+        <h3><svg class="icono"><use href="#i-pedidos"/></svg> Pedidos y encargos por estado</h3>
+        <p>Los pedidos de la tienda web y los encargos del local en un tablero: <b>Por confirmar pago, Nuevo, Armando, Listo</b>. Cada tarjeta muestra la hora de entrega, la dirección, la nota de la tarjeta y si ya está pagado.</p>
+        <ul class="lista-check"><li>Ver el comprobante y confirmar el pago</li><li>Imprimir ticket u orden de armado</li><li>Avisar al cliente por WhatsApp con un toque</li></ul>
+      </div>
+      <button class="funcion__img" data-zoom="img/pantallas/pc-pedidos.webp" aria-label="Ampliar"><img loading="lazy" src="img/pantallas/pc-pedidos.webp" alt="Tablero de pedidos por estado" width="1600" height="960"></button>
+    </div>
+
+    <div class="funcion funcion--inv revelar">
+      <div class="funcion__texto">
+        <span class="funcion__num">04</span>
+        <h3><svg class="icono"><use href="#i-caja2"/></svg> Inventario de flores por tallos</h3>
+        <p>Cada flor se maneja en tallos y en su presentación de compra (paquete de 25, manojo de 10…). Aviso cuando baja del mínimo, <b>recibir mercancía</b> en un toque y recetas para los ramos fijos.</p>
+        <ul class="lista-check"><li>Qué pedir al proveedor</li><li>Compras y facturas</li><li>Registro de pérdidas (flor marchita)</li></ul>
+      </div>
+      <button class="funcion__img" data-zoom="img/pantallas/pc-inventario.webp" aria-label="Ampliar"><img loading="lazy" src="img/pantallas/pc-inventario.webp" alt="Inventario de flores sueltas por tallos" width="1600" height="960"></button>
+    </div>
+
+    <div class="funcion revelar">
+      <div class="funcion__texto">
+        <span class="funcion__num">05</span>
+        <h3><svg class="icono"><use href="#i-chat"/></svg> WhatsApp dentro de la caja</h3>
+        <p>Se vincula el WhatsApp del local y los chats aparecen en la sección Mensajes. Se ve quién respondió, los pedidos de ese cliente y con <b>+ Pedido</b> la conversación queda como encargo.</p>
+      </div>
+      <button class="funcion__img" data-zoom="img/pantallas/pc-whatsapp.webp" aria-label="Ampliar"><img loading="lazy" src="img/pantallas/pc-whatsapp.webp" alt="Chats de WhatsApp dentro del sistema" width="1600" height="960"></button>
+    </div>
+
+    <div class="funcion funcion--inv revelar">
+      <div class="funcion__texto">
+        <span class="funcion__num">06</span>
+        <h3><svg class="icono"><use href="#i-reporte"/></svg> Reportes que se entienden</h3>
+        <p>Vendido hoy, vendido en el mes, <b>ganancia bruta</b> y lo que realmente queda después de gastos y pérdidas. Semana a semana, los más vendidos con su ganancia y exportación a <b>Excel (CSV)</b>.</p>
+      </div>
+      <button class="funcion__img" data-zoom="img/pantallas/pc-reportes.webp" aria-label="Ampliar"><img loading="lazy" src="img/pantallas/pc-reportes.webp" alt="Reportes de ventas y ganancias" width="1600" height="960"></button>
+    </div>
+
+    <div class="funcion revelar">
+      <div class="funcion__texto">
+        <span class="funcion__num">07</span>
+        <h3><svg class="icono"><use href="#i-equipo"/></svg> Gastos, equipo y retiros</h3>
+        <p>Anotar un gasto (sale de la caja si es en efectivo), pagar a una empleada por día o por comisión y registrar los <b>retiros de la dueña</b> para que la caja cuadre.</p>
+      </div>
+      <button class="funcion__img" data-zoom="img/pantallas/pc-gastos.webp" aria-label="Ampliar"><img loading="lazy" src="img/pantallas/pc-gastos.webp" alt="Gastos, pagos al equipo y retiros" width="1600" height="960"></button>
+    </div>
+
+    <div class="funcion funcion--inv revelar">
+      <div class="funcion__texto">
+        <span class="funcion__num">08</span>
+        <h3><svg class="icono"><use href="#i-qr"/></svg> QR y PIN para cada vendedora</h3>
+        <p>Cada persona tiene un QR fijo: lo escanea con la cámara, escribe su PIN y entra desde su celular. Si se pierde, se cambia el código y el anterior deja de servir. También hay QR de un solo uso para conectar un celular nuevo.</p>
+      </div>
+      <button class="funcion__img" data-zoom="img/pantallas/pc-qr-equipo.webp" aria-label="Ampliar"><img loading="lazy" src="img/pantallas/pc-qr-equipo.webp" alt="QR de cada integrante del equipo" width="1600" height="960"></button>
+    </div>
+
+    <div class="mini-funciones">
+      <article class="mini revelar"><svg class="icono"><use href="#i-impresora"/></svg><h4>Tickets y orden de armado</h4><p>Ticket para el cliente y orden de armado para quien hace el ramo.</p></article>
+      <article class="mini revelar"><svg class="icono"><use href="#i-moto"/></svg><h4>Domicilios</h4><p>Dirección, fecha y hora de entrega en cada pedido.</p></article>
+      <article class="mini revelar"><svg class="icono"><use href="#i-reloj"/></svg><h4>Por entregar pronto</h4><p>Aviso de los pedidos cuya hora de entrega está cerca.</p></article>
+      <article class="mini revelar"><svg class="icono"><use href="#i-escudo"/></svg><h4>Respaldo</h4><p>Copias de seguridad de la información del negocio.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- E. FLUJO -->
+<section class="seccion seccion--oscura" id="flujo">
+  <div class="contenedor">
+    <div class="encabezado revelar">
+      <p class="etiqueta">Cómo se usa</p>
+      <h2>Un día en la floristería</h2>
+    </div>
+    <ol class="flujo">
+      <li class="paso revelar"><span class="paso__hora">8:00</span><h3>Abre la caja</h3><p>La vendedora entra con su PIN y abre la caja con la base del día.</p></li>
+      <li class="paso revelar"><span class="paso__hora">9:00</span><h3>Llega el proveedor</h3><p>Con “Recibir mercancía” las rosas y hortensias quedan en el inventario por tallos.</p></li>
+      <li class="paso revelar"><span class="paso__hora">11:30</span><h3>Venta en mostrador</h3><p>Un ramo de 12 rosas y una paleta de sombras: dos toques y se cobra en Nequi.</p></li>
+      <li class="paso revelar"><span class="paso__hora">14:00</span><h3>Pedido por la web</h3><p>Un cliente arma su ramo, pide domicilio para las 7 p. m. y sube su comprobante.</p></li>
+      <li class="paso revelar"><span class="paso__hora">17:00</span><h3>Armar y entregar</h3><p>Se imprime la orden de armado, el pedido pasa a Listo y se avisa por WhatsApp.</p></li>
+      <li class="paso revelar"><span class="paso__hora">19:00</span><h3>Cierre de caja</h3><p>Se cuenta el efectivo, se compara con lo esperado y la dueña ve el reporte del día.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- F. PANTALLAS -->
+<section class="seccion" id="pantallas">
+  <div class="contenedor">
+    <div class="encabezado revelar">
+      <p class="etiqueta">Pantallas por rol</p>
+      <h2>Cada quien ve lo que necesita</h2>
+    </div>
+    <div class="pestanas revelar" role="tablist">
+      <button class="pestana activa" data-tab="vendedora" role="tab">Vendedora (celular)</button>
+      <button class="pestana" data-tab="duena" role="tab">Dueña (computador)</button>
+      <button class="pestana" data-tab="cliente" role="tab">Cliente (tienda web)</button>
+    </div>
+
+    <div class="panel activo" data-panel="vendedora">
+      <div class="celulares">
+        <figure class="revelar"><button class="marco marco--cel" data-zoom="img/pantallas/cel-pin.webp"><img loading="lazy" src="img/pantallas/cel-pin.webp" alt="Entrada con PIN"></button><figcaption>Entra con su PIN</figcaption></figure>
+        <figure class="revelar"><button class="marco marco--cel" data-zoom="img/pantallas/cel-caja.webp"><img loading="lazy" src="img/pantallas/cel-caja.webp" alt="Caja en el celular"></button><figcaption>Vende con la barra de cobro siempre abajo</figcaption></figure>
+        <figure class="revelar"><button class="marco marco--cel" data-zoom="img/pantallas/cel-corregir.webp"><img loading="lazy" src="img/pantallas/cel-corregir.webp" alt="Corregir productos"></button><figcaption>Corrige cantidades sin salir</figcaption></figure>
+        <figure class="revelar"><button class="marco marco--cel" data-zoom="img/pantallas/cel-pedidos.webp"><img loading="lazy" src="img/pantallas/cel-pedidos.webp" alt="Pedidos en el celular"></button><figcaption>Ve y avanza los pedidos</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="duena">
+      <div class="rejilla-pc">
+        <button class="marco marco--pc revelar" data-zoom="img/pantallas/pc-cobro.webp"><div class="marco__barra"><i></i><i></i><i></i><span>Cobrar</span></div><img loading="lazy" src="img/pantallas/pc-cobro.webp" alt="Ventana de cobro"></button>
+        <button class="marco marco--pc revelar" data-zoom="img/pantallas/pc-reportes-2.webp"><div class="marco__barra"><i></i><i></i><i></i><span>Reportes</span></div><img loading="lazy" src="img/pantallas/pc-reportes-2.webp" alt="Más reportes"></button>
+        <button class="marco marco--pc revelar" data-zoom="img/pantallas/pc-ajustes.webp"><div class="marco__barra"><i></i><i></i><i></i><span>Ajustes</span></div><img loading="lazy" src="img/pantallas/pc-ajustes.webp" alt="Ajustes del negocio"></button>
+        <button class="marco marco--pc revelar" data-zoom="img/pantallas/pc-inventario.webp"><div class="marco__barra"><i></i><i></i><i></i><span>Inventario</span></div><img loading="lazy" src="img/pantallas/pc-inventario.webp" alt="Inventario"></button>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="cliente">
+      <div class="cliente">
+        <button class="marco marco--pc revelar" data-zoom="img/pantallas/pc-tienda.webp"><div class="marco__barra"><i></i><i></i><i></i><span>Tienda web</span></div><img loading="lazy" src="img/pantallas/pc-tienda.webp" alt="Tienda web en computador"></button>
+        <div class="celulares celulares--2">
+          <figure class="revelar"><button class="marco marco--cel" data-zoom="img/pantallas/cel-tienda.webp"><img loading="lazy" src="img/pantallas/cel-tienda.webp" alt="Tienda web en celular"></button><figcaption>Arma tu propio ramo</figcaption></figure>
+          <figure class="revelar"><button class="marco marco--cel" data-zoom="img/pantallas/cel-tienda-2.webp"><img loading="lazy" src="img/pantallas/cel-tienda-2.webp" alt="Catálogo en celular"></button><figcaption>Catálogo con fotos</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- G. VALOR -->
+<section class="seccion seccion--suave" id="valor">
+  <div class="contenedor">
+    <div class="encabezado revelar">
+      <p class="etiqueta">Por qué Flor &amp; Belleza</p>
+      <h2>Lo que gana el negocio</h2>
+    </div>
+    <div class="beneficios">
+      <article class="beneficio revelar"><b>Menos tiempo</b><p>Un ramo de 12 rosas se vende con dos toques, y el precio de un ramo al gusto sale solo.</p></article>
+      <article class="beneficio revelar"><b>Ningún encargo olvidado</b><p>Todo con fecha, hora y estado; aviso de lo que está por entregarse.</p></article>
+      <article class="beneficio revelar"><b>Flores bajo control</b><p>Se sabe cuántos tallos hay, qué pedir y cuánto se pierde.</p></article>
+      <article class="beneficio revelar"><b>Caja que cuadra</b><p>Cada peso con su medio de pago, gasto o retiro registrado.</p></article>
+      <article class="beneficio revelar"><b>Vender por internet</b><p>Tienda web propia con domicilio y comprobante, sin comisiones por pedido.</p></article>
+      <article class="beneficio revelar"><b>Decisiones con datos</b><p>Qué se vende, cuánto se gana y cómo va cada vendedora.</p></article>
+    </div>
+
+    <div class="tabla-wrap revelar">
+      <table class="tabla">
+        <thead><tr><th></th><th>Cuaderno y calculadora</th><th class="tabla__nos">Flor &amp; Belleza</th></tr></thead>
+        <tbody>
+          <tr><td>Precio de un ramo al gusto</td><td><svg><use href="#i-x"/></svg> Se suma a mano</td><td><svg><use href="#i-check"/></svg> Automático, con armado</td></tr>
+          <tr><td>Encargos con hora de entrega</td><td><svg><use href="#i-x"/></svg> Papelitos</td><td><svg><use href="#i-check"/></svg> Tablero por estado y alertas</td></tr>
+          <tr><td>Inventario de flores</td><td><svg><use href="#i-x"/></svg> A ojo</td><td><svg><use href="#i-check"/></svg> Por tallos y paquetes, con mínimos</td></tr>
+          <tr><td>Pedidos por internet</td><td><svg><use href="#i-x"/></svg> Solo por chat</td><td><svg><use href="#i-check"/></svg> Tienda web con domicilio</td></tr>
+          <tr><td>WhatsApp</td><td><svg><use href="#i-x"/></svg> En un celular aparte</td><td><svg><use href="#i-check"/></svg> Dentro de la caja</td></tr>
+          <tr><td>Cierre de caja</td><td><svg><use href="#i-x"/></svg> Descuadres sin explicación</td><td><svg><use href="#i-check"/></svg> Esperado vs. contado</td></tr>
+          <tr><td>Ventas por vendedora</td><td><svg><use href="#i-x"/></svg> No se sabe</td><td><svg><use href="#i-check"/></svg> Cada una con su PIN</td></tr>
+          <tr><td>Reportes</td><td><svg><use href="#i-x"/></svg> Al final del mes, si acaso</td><td><svg><use href="#i-check"/></svg> En vivo y exportables a Excel</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- H. CIERRE -->
+<section class="cierre" id="contacto">
+  <div class="contenedor cierre__caja revelar">
+    <span class="cierre__flor">💐</span>
+    <h2>¿Quiere verlo funcionando en su floristería?</h2>
+    <p>Le mostramos el sistema con sus propios productos y precios. Sin compromiso.</p>
+    <a class="boton boton--grande" data-wa href="#"><svg><use href="#i-chat"/></svg> Escribir por WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie__grid">
+    <div><span class="barra__logo">🌸</span> <b>Flor &amp; Belleza</b> · Sistema para floristerías</div>
+    <p>Desarrollado por <b>Juan Pablo López</b> y <b>Juan Pablo Criollo</b>, Engineers.</p>
+  </div>
+</footer>
+
+<div class="visor" id="visor" hidden><button class="visor__cerrar" aria-label="Cerrar">✕</button><img alt=""></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
