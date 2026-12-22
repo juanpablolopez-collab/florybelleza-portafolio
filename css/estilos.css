@@ -107,10 +107,11 @@ button.marco:hover{transform:translateY(-4px)}
 @media(max-width:560px){.problema{grid-template-columns:1fr}}
 
 /* funciones */
-.funcion{display:grid;grid-template-columns:1fr 1.45fr;gap:56px;align-items:center;margin-bottom:90px}
+.funciones-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:48px}
+.funcion{background:#fff;border:1px solid #f3d3dd;border-radius:22px;padding:30px 32px;box-shadow:0 24px 50px -36px rgba(142,29,71,.45)}
 .funcion--inv .funcion__texto{order:2}
 .funcion__num{font-family:"Playfair Display",serif;font-size:3rem;font-weight:800;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.funcion h3{display:flex;align-items:center;gap:12px;font-size:1.8rem;margin:8px 0 14px;color:var(--vino)}
+.funcion h3{display:flex;align-items:center;gap:12px;font-size:1.5rem;margin:8px 0 12px;color:var(--vino)}
 .funcion p{color:#6b4a59}
 .funcion p b{color:var(--tinta-c)}
 .lista-check{list-style:none;margin-top:16px;display:grid;gap:8px}
@@ -123,7 +124,7 @@ button.marco:hover{transform:translateY(-4px)}
 .mini{background:#fff;border:1px solid #f6d5df;border-radius:18px;padding:22px}
 .mini h4{font-size:1.08rem;margin:10px 0 6px;color:var(--vino)}
 .mini p{font-size:.88rem;color:#7a5566}
-@media(max-width:900px){.funcion{grid-template-columns:1fr;gap:26px;margin-bottom:64px}.funcion--inv .funcion__texto{order:0}.mini-funciones{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.funciones-grid{grid-template-columns:1fr}.funcion{padding:24px 22px}.mini-funciones{grid-template-columns:1fr 1fr}}
 
 /* flujo */
 .flujo{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:16px;position:relative}
